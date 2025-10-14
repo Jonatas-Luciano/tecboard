@@ -19,7 +19,7 @@ body{
     background-color: #0E1014;
     color: white;
     font-family: "Poppins", Arial, Helvetica, sans-serif;
-    overflow: hidden;
+    overflow-x: hidden;
     }
 
 header{
